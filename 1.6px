@@ -1,0 +1,3 @@
+
+Summary: I adjusted the chevron pseudo-element positions so the dropdown arrow sits a bit more to the left on both desktop and small screens (right: 18px → 22px, and 14px → 16px).
+

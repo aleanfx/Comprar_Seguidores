@@ -1,0 +1,15 @@
+{
+  "name": "boostsocial-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static demo site prepared for Vercel deployment (all files in root).",
+  "scripts": {
+    "dev": "vercel dev --listen 3000",
+    "start": "vercel dev --listen 3000",
+    "build": "echo \"static\""
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
+
